@@ -21,13 +21,13 @@ url-shortener/
 cd url-shortener
 
 # 2. Build and start the containers
-docker compose up --build -d
+docker-compose up --build -d
 
 # 3. Verify both containers are running
-docker compose ps
+docker-compose ps
 ```
 
-The API is available at **http://localhost:8000**.
+The API will be available at **http://localhost:8000**.
 
 ## Usage
 
@@ -57,6 +57,6 @@ curl -L http://localhost:8000/a1B2c3
 ## Stopping
 
 ```bash
-docker compose down            # stop containers
-docker compose down -v         # stop and remove Redis data volume
+docker-compose down            # stop containers
+docker-compose down -v         # stop and remove Redis data volume
 ```
